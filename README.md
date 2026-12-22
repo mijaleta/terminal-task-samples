@@ -33,7 +33,7 @@ trusts it stops too early.
 
 ### Files
 
-| | |
+| File or folder | What it is |
 |---|---|
 | [`instruction.md`](thirteen-month-payroll/instruction.md) | What the agent is asked to do |
 | [`environment/`](thirteen-month-payroll/environment) | The container with the broken program, its docs and data |
