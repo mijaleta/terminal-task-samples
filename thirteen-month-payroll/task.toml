@@ -1,0 +1,29 @@
+schema_version = "1.4"
+artifacts = ["/app/payroll"]
+
+[task]
+name = "mijaleta/thirteen-month-payroll"
+version = "1.0.0"
+description = "Fix a payroll program that was moved to the Ethiopian calendar and clock."
+authors = [{ name = "Miretu Jaleta" }]
+keywords = ["python", "debugging", "calendar", "time", "payroll"]
+
+[metadata]
+category = "software_engineering"
+difficulty = "medium"
+difficulty_explanation = "The bugs hide each other and the checked sample passes from the start, so the whole program has to be compared with the written rules."
+expert_time_estimate_min = 60.0
+junior_time_estimate_min = 240.0
+
+[agent]
+timeout_sec = 1800.0
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+
+[environment]
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
